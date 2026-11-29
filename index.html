@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vaibhav D A - AI engineer, co-founder of Corrobo</title>
-<meta name="description" content="Vaibhav D A, AI engineer and co-founder of Corrobo, Bangalore. Builds document intelligence and name screening for lenders and banks, and a voice agent for bank fraud checks.">
+<meta name="description" content="Vaibhav D A, AI engineer and co-founder of Corrobo, Bangalore. Builds AI for compliance work in banks and lending.">
 <link rel="canonical" href="https://lonewarrior96.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vaibhav D A">
 <meta property="og:title" content="Vaibhav D A - AI engineer, co-founder of Corrobo">
-<meta property="og:description" content="I build AI for banking compliance: document intelligence and name screening for lenders and banks, and a voice agent for bank fraud checks.">
+<meta property="og:description" content="I build AI for compliance work in banks and lending.">
 <meta property="og:image" content="https://lonewarrior96.github.io/media/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://lonewarrior96.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vaibhav D A - AI engineer, co-founder of Corrobo">
-<meta name="twitter:description" content="I build AI for banking compliance: document intelligence and name screening for lenders and banks, and a voice agent for bank fraud checks.">
+<meta name="twitter:description" content="I build AI for compliance work in banks and lending.">
 <meta name="twitter:image" content="https://lonewarrior96.github.io/media/og.jpg">
 <style>
 /* Layout: scrolling page. First screen = short intro over a dimmed particle ring; then projects as wide rows; personal notes last. */
@@ -122,6 +122,8 @@ section.sec .small { font-size: 16px; color: var(--muted); margin-top: 10px; max
 }
 .card .soon { display: inline-block; font-family: var(--mono); font-size: 14px; margin-top: 18px; color: var(--muted); }
 .thumb.blank { display: grid; place-items: center; color: #555; }
+.work .private { font-size: 18px; color: var(--text); padding: 28px 0 8px; max-width: 760px; }
+.thumb.blank .mono-mark { font-family: var(--mono); font-size: 40px; color: #555; }
 .thumb.blank svg { width: 60%; height: auto; }
 @media (max-width: 860px) {
   section.sec { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-bottom: 36px; }
@@ -147,7 +149,7 @@ section.sec .small { font-size: 16px; color: var(--muted); margin-top: 10px; max
 
   <section class="hero">
     <h1>I build AI for Indian banking.</h1>
-    <p>Vaibhav D A, AI engineer and co-founder of <a href="https://corrobo.ai/" target="_blank" rel="noopener">Corrobo</a>, Bangalore. I build document intelligence and name screening for lenders and banks, and Skimstone, a voice agent for bank fraud checks.</p>
+    <p>Vaibhav D A, AI engineer and co-founder of <a href="https://corrobo.ai/" target="_blank" rel="noopener">Corrobo</a>, Bangalore. I build AI for compliance work in banks and lending.</p>
     <div class="links"><a href="mailto:vaibhavda@corrobo.ai">vaibhavda@corrobo.ai</a><a href="https://www.linkedin.com/in/vaibhav-d-a-v/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/lonewarrior96" target="_blank" rel="noopener">GitHub</a><a href="/vaibhav-d-a-resume.pdf" download>Resume (PDF)</a></div>
     <p class="skills"><span>[skills]</span> Python · Vision-language model fine-tuning · Document intelligence and OCR · Voice agents · Agent tooling and evals · AML and sanctions screening</p>
   </section>
@@ -163,52 +165,21 @@ section.sec .small { font-size: 16px; color: var(--muted); margin-top: 10px; max
   <section class="work" id="work" aria-labelledby="work-h">
     <div class="work-head">
       <h2 id="work-h">[work]</h2>
-      <div class="tags" role="toolbar" aria-label="Filter projects">
-        <button type="button" class="on" data-f="all" aria-pressed="true">All</button><button type="button" data-f="bank" aria-pressed="false">Banking AI</button><button type="button" data-f="voice" aria-pressed="false">Voice</button><button type="button" data-f="agents" aria-pressed="false">AI agents</button>
-      </div>
     </div>
 
-    <article class="card" data-t="bank agents">
-      <a class="thumb" href="media/corrobo-demo.mp4" target="_blank" rel="noopener" aria-label="Watch the Corrobo demo (49 seconds)"><video src="media/corrobo-loop.mp4" poster="media/corrobo-frame.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-      <div>
-        <span class="label">Compliance AI · 2026</span>
-        <h3>Corrobo</h3>
-        <p>Document intelligence and name screening for lenders and banks. It reads bank statements, payslips, tax returns, IDs and bills, and flags what a person should check before a loan or account is approved. Runs on the bank's own hardware.</p>
-        <div class="proof">Own fine-tuned document model · own watchlist database · an analyst makes every call</div>
-        <a class="go" href="https://corrobo.ai/" target="_blank" rel="noopener">corrobo.ai -&gt;</a> <a class="go" href="media/corrobo-demo.mp4" target="_blank" rel="noopener">Watch the 49 s demo -&gt;</a>
-      </div>
-    </article>
+    <p class="private">Building in private: products in compliance and clinical software. Happy to show them on request.</p>
 
-    <article class="card" data-t="bank voice">
-      <div class="thumb"><video src="media/skimstone.mp4" poster="media/skimstone-frame.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+    <!-- ml-from-scratch card: publish once github.com/lonewarrior96/ml-from-scratch is public.
+    <article class="card" data-t="oss">
+      <div class="thumb blank" aria-hidden="true"><span class="mono-mark">ml/</span></div>
       <div>
-        <span class="label">Voice agent for bank fraud checks · in development</span>
-        <h3>Skimstone</h3>
-        <p>Calls a customer to confirm a flagged payment before the money leaves, in Hindi, Hinglish or English. It never asks for an OTP and hands real victims to a person.</p>
-        <div class="proof">Hindi, Hinglish, English · a person decides every high-risk call</div>
+        <span class="label">Open source · 2026</span>
+        <h3>ml-from-scratch</h3>
+        <p>Machine-learning methods implemented from scratch in Python.</p>
+        <a class="go" href="https://github.com/lonewarrior96/ml-from-scratch" target="_blank" rel="noopener">View on GitHub -&gt;</a>
       </div>
     </article>
-
-    <article class="card" data-t="agents">
-      <div class="thumb"><img src="media/earlyman.jpg" alt="Earlyman home page" loading="lazy"></div>
-      <div>
-        <span class="label">Developer tool · Oct 2026</span>
-        <h3>Earlyman</h3>
-        <p>In testing: shows why AI coding agents fail and what they cost, per pull request, with a rule to stop the same mistake next time.</p>
-        <div class="proof">Runs locally · prompts never stored</div>
-      </div>
-    </article>
-
-    <article class="card" data-t="health">
-      <a class="thumb" href="media/medirec-demo.mp4" target="_blank" rel="noopener" aria-label="Watch the MediRec ClinicOS demo (6 minutes 47 seconds)"><video src="media/medirec-loop.mp4" poster="media/medirec-frame.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-      <div>
-        <span class="label">Clinic software · 2026</span>
-        <h3>MediRec ClinicOS</h3>
-        <p>Software for small clinics, with separate logins for each role and a safety check that stops risky prescriptions before they reach the patient.</p>
-        <div class="proof">Role logins · prescription safety gate</div>
-        <a class="go" href="media/medirec-demo.mp4" target="_blank" rel="noopener">Watch the 6 min demo (synthetic clinic data) -&gt;</a>
-      </div>
-    </article>
+    -->
   </section>
 
   <section class="sec" id="experience">
@@ -259,7 +230,9 @@ section.sec .small { font-size: 16px; color: var(--muted); margin-top: 10px; max
   <section class="sec" id="open-source">
     <h2>[open source]</h2>
     <ul class="list">
-      <li><a class="t" href="https://github.com/lonewarrior96/paired-eval" target="_blank" rel="noopener">paired-eval</a><span class="d">A small Python toolkit that tells you whether model B is really better than model A on the same test set, or just noise: paired bootstrap, McNemar, sign test, seed-noise check.</span><span class="s">Live 27 Nov</span></li>
+      <!-- paired-eval: restore (label "Released") once github.com/lonewarrior96/paired-eval is public.
+      <li><a class="t" href="https://github.com/lonewarrior96/paired-eval" target="_blank" rel="noopener">paired-eval</a><span class="d">A small Python toolkit that tells you whether model B is really better than model A on the same test set, or just noise: paired bootstrap, McNemar, sign test, seed-noise check.</span><span class="s">Released</span></li>
+      -->
       <li><a class="t" href="https://github.com/data-privacy-stack/presidio/pull/2478" target="_blank" rel="noopener">Presidio · Malaysian MyKad recognizer</a><span class="d">Detects Malaysian national ID numbers in text for the open-source PII detection framework. Pull request #2478.</span><span class="s">Under review</span></li>
     </ul>
   </section>
