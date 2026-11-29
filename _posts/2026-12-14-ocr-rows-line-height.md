@@ -27,7 +27,7 @@ class Box:
     @property
     def h(self): return self.y1 - self.y0
 
-def group_rows(boxes, k=0.6):
+def group_rows(boxes, k=0.5):
     rows = []
     for b in sorted(boxes, key=lambda b: b.cy):
         if rows and abs(b.cy - rows[-1]["cy"]) <= k * b.h:
@@ -51,7 +51,7 @@ On real statements, some boxes are much shorter than the line they sit on:
 
 A box half the normal height gets half the tolerance.
 
-**Worked example.** A row's centre is at y = 500. Normal words are 20 px tall, so with `k = 0.6` they may sit up to 12 px away and still join the row. Now a faded amount `1,250.00` comes back from OCR only 10 px tall, with its centre at y = 508 because the photo is slightly skewed. Its tolerance is 0.6 × 10 = 6 px. It is 8 px away, so it starts a row of its own.
+**Worked example.** A row's centre is at y = 500. Normal words are 20 px tall, so with `k = 0.5` they may sit up to 10 px away and still join the row. Now a faded amount `1,250.00` comes back from OCR only 10 px tall, with its centre at y = 508 because the photo is slightly skewed. Its tolerance is 0.5 × 10 = 5 px. It is 8 px away, so it starts a row of its own.
 
 The transaction row has lost its amount. A new row with just `1,250.00` appears below it. The balance check (opening + credits − debits = closing, row by row) fails at that row, and the statement is flagged even though the document is fine.
 
@@ -62,7 +62,7 @@ The page already tells you how tall a line is. The median box height on the page
 ```python
 from statistics import median
 
-def group_rows(boxes, k=0.6, page_scale=1.0):
+def group_rows(boxes, k=0.5, page_scale=1.0):
     if not boxes:
         return []
     line_h = median(b.h for b in boxes)
@@ -78,7 +78,7 @@ def group_rows(boxes, k=0.6, page_scale=1.0):
     return [sorted(r["boxes"], key=lambda b: b.x0) for r in rows]
 ```
 
-In the example, the faded amount now gets 0.6 × max(10, 20) = 12 px. It is 8 px away, so it joins its row.
+In the example, the faded amount now gets 0.5 × max(10, 20) = 10 px. It is 8 px away, so it joins its row.
 
 Two details matter:
 
