@@ -1,0 +1,39 @@
+# GitHub Pages builds this site with Jekyll. index.html has no front matter, so Jekyll copies it unchanged;
+# only the blog (blog/, _posts/, _layouts/, assets/blog.css) goes through the templates.
+title: Vaibhav D A
+description: Notes from building AI for compliance in Indian banking.
+url: https://lonewarrior96.github.io
+baseurl: ""
+author:
+  name: Vaibhav D A
+timezone: Asia/Kolkata
+
+# Posts dated in the future are not built (Jekyll default, stated here on purpose).
+# A post appears on the first build on or after its date and time.
+future: false
+
+permalink: /blog/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      disable: true
+
+plugins:
+  - jekyll-feed
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - README.md
+  - "shot-*.png"

@@ -1,0 +1,20 @@
+---
+layout: blog
+---
+<article class="post">
+  <header class="post-head">
+    <p class="label"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time> · Vaibhav D A · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</p>
+    <h1>{{ page.title }}</h1>
+    {%- if page.description %}
+    <p class="dek">{{ page.description }}</p>
+    {%- endif %}
+  </header>
+  <div class="prose">
+{{ content }}
+  </div>
+  <nav class="post-foot" aria-label="More writing">
+    <a href="/blog/">&lt;- All writing</a>
+    {%- if page.previous %}<a href="{{ page.previous.url }}">Previous: {{ page.previous.title }}</a>{% endif %}
+    {%- if page.next %}<a href="{{ page.next.url }}">Next: {{ page.next.title }}</a>{% endif %}
+  </nav>
+</article>
