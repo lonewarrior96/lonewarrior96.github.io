@@ -1,0 +1,29 @@
+---
+layout: blog
+title: Writing
+description: Notes from building AI for compliance in Indian banking. Mostly bugs we hit and the checks we added so they do not come back.
+---
+<section class="blog-head">
+  <h2>[writing]</h2>
+  <div>
+    <h1>Writing</h1>
+    <p class="lead">Notes from building AI for compliance in Indian banking. Mostly the bugs we hit, and the checks we added so they do not come back.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>[posts]</h2>
+  {%- if site.posts.size > 0 %}
+  <ul class="list posts">
+    {%- for post in site.posts %}
+    <li>
+      <a class="t" href="{{ post.url }}">{{ post.title }}</a>
+      {%- if post.description %}<span class="d">{{ post.description }}</span>{% endif %}
+      <time class="s" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="small">The first post goes up on 7 December 2026. Follow the <a href="/blog/feed.xml">Atom feed</a> to get it.</p>
+  {%- endif %}
+</section>
